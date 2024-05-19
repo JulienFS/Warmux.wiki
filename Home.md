@@ -1,4 +1,5 @@
 Wecome to the project that aims at reviving the Warmux game.
+Join us on Discord : https://discord.gg/2F8ge8DFpN
 
 Main goals:
 * setup a CI to automate builds
@@ -7,5 +8,12 @@ Main goals:
 * bump the underlying framework/engine
 * revamp the UI for a modern look and feel
 * ease installation/setup/pre-game to an ultra fast LAN-ready experience
+* push the game forward with exciting gameplay
 
-Join us on Discord : https://discord.gg/2F8ge8DFpN
+Side quests:
+* find all existing forks
+* backport work on existing forks here
+* find existing communities
+* get bug fix/feature requests from communities
+* bring more people to the project for more fun
+* establish a roadmap with professional product and project management methodologies
