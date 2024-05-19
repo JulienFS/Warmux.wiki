@@ -17,3 +17,9 @@ Side quests:
 * get bug fix/feature requests from communities
 * bring more people to the project for more fun
 * establish a roadmap with professional product and project management methodologies
+
+
+All the help is welcome, but specific profiles are very needed:
+* a community manager/marketing enthusiast
+* a graphic artist
+* someone with a good knowledge of software licensing
